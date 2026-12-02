@@ -276,6 +276,9 @@ availabilityForm.addEventListener(
         alert(
             "空き状況を保存しました"
         );
+        showPage(
+            "menu-page"
+        );
     }
 );
 
