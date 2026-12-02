@@ -275,12 +275,7 @@ saveAvailability();
 
 alert("空き状況を保存しました");
 
-/* 画面を切り替える */
-document.getElementById("register-page")
-    .style.display = "none";
 
-document.getElementById("menu-page")
-    .style.display = "block";
     }
 );
 
