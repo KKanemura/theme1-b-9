@@ -271,10 +271,16 @@ availabilityForm.addEventListener(
             ] = updatedItem;
         }
 
-        saveAvailability();
+saveAvailability();
 
-        alert("空き状況を保存しました");
-        showPage("menu-page");
+alert("空き状況を保存しました");
+
+document.getElementById("register-page")
+    .style.display = "none";
+
+document.getElementById("menu-page")
+    .style.display = "block";
+    
         
     }
 );
