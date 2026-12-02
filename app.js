@@ -273,9 +273,9 @@ availabilityForm.addEventListener(
 
         saveAvailability();
 
-        alert(
-            "空き状況を保存しました"
-        );
+        alert("空き状況を保存しました");
+        showPage("menu-page");
+        
     }
 );
 
